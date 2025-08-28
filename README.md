@@ -32,8 +32,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Add your solution URL here]
-- Live Site URL: [Add your live site URL here]
+- Solution URL: [https://www.frontendmentor.io/solutions/nft-preview-card-using-scss-kS-tAo3MAZ](https://www.frontendmentor.io/solutions/nft-preview-card-using-scss-kS-tAo3MAZ)
+- Live Site URL: [https://nasehqusyairy.github.io/nft-preview-card-component-challenge/](https://nasehqusyairy.github.io/nft-preview-card-component-challenge/)
 
 
 ## Built With
